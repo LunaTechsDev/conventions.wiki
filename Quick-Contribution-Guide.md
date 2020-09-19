@@ -6,4 +6,5 @@ To quickly get started with contributing to our projects, please follow the inst
 3. Push changes to your forked repo
 4. Start a PR with the original LunaTechsDev repo's master branch as the target. ([How to submit PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request))
 5. Wait for your changes to be reviewed and discussed.
+6. Upon acceptance, a Squash and Merge is done to complete the PR.
   
